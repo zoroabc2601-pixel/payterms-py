@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payterms"
+version = "0.1.0"
+description = "Parse invoice payment terms (Net 30, 2/10 net 30, EOM, MFI/prox, business days, COD) into exact due dates and discount deadlines over TARGET2, UK and US Federal Reserve calendars."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zoro" }]
+keywords = [
+    "payment-terms",
+    "invoicing",
+    "net-30",
+    "due-date",
+    "eom",
+    "business-days",
+    "target2",
+    "accounts-receivable",
+    "billing",
+    "early-payment-discount",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+# Placeholder owner handle: swapped for the maintainer's real GitHub
+# handle in one pass at first publication (see the portfolio
+# publish-readiness audit). Do not publish with this URL as-is.
+Homepage = "https://github.com/zoroabc2601-pixel/payterms-py"
+Repository = "https://github.com/zoroabc2601-pixel/payterms-py"
+
+[project.scripts]
+payterms = "payterms.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+payterms = ["py.typed"]
